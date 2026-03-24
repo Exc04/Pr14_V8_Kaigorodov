@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pr14_v8_Kaigorodov</string>
+    <string name="profile">Профиль пользователя</string>
+    <string name="vhod">Вход не выполнен</string>
+    <string name="voyti">Войти</string>
+    <string name="registr">Регистрация</string>
+    <string name="add_bud">Добавить будильник</string>
+</resources>
